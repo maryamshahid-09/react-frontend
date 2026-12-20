@@ -6,7 +6,7 @@ describe('App component', () => {
   it('shows the assignment heading', () => {
     render(<App />)
     expect(
-      screen.getByRole('heading', { name: /Cloud Computing Assignment - Maryam/i })
+      screen.getByRole('heading', { name: /Wrong Heading/i })
     ).toBeInTheDocument()
   })
 
